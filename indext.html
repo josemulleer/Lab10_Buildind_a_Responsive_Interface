@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Data Viewer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>User Data Lookup</h1>
+    <p>Enter a user ID from 1 to 10 to see their information.</p>
+
+    <div class="controls">
+      <input type="number" id="userIdInput" placeholder="Enter user ID (1-10)" />
+      <button id="fetchBtn">Fetch User</button>
+    </div>
+
+    <div id="result" class="card">
+      <p>User information will show here.</p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
